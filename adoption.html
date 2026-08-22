@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt a Pet | Pawfect Homes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>🐾 Pawfect Homes</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="pets.html">Pets</a>
+            <a href="adoption.html">Adopt</a>
+        </div>
+    </nav>
+</header>
+
+<section class="adoption">
+
+    <h1>Adopt Your New Friend ❤️</h1>
+    <p>Fill out the form to begin your adoption journey.</p>
+
+    <form>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone"
+               placeholder="Enter your phone number" required>
+
+        <label for="pet">Choose a Pet</label>
+        <select id="pet" required>
+            <option value="">-- Select Pet --</option>
+            <option>Bruno</option>
+            <option>Max</option>
+            <option>Luna</option>
+            <option>Bella</option>
+            <option>Milo</option>
+            <option>Coco</option>
+        </select>
+
+        <label for="home">Type of Home</label>
+        <select id="home">
+            <option>Apartment</option>
+            <option>Independent House</option>
+            <option>Farm House</option>
+        </select>
+
+        <label for="reason">Why do you want to adopt?</label>
+        <textarea id="reason"
+                  placeholder="Tell us about yourself..."
+                  required></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Pawfect Homes | Every Paw Deserves a Home 🐾</p>
+</footer>
+
+</body>
+</html>
